@@ -1,5 +1,7 @@
 # Klasifikasi Jenis Anggur dari Analisis Kimia (Kasus 1)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1PeQg1Q4fVrduZo-bpgR5MkPuB5PrxNEW)
+
 Proyek *machine learning* untuk mengklasifikasikan kultivar anggur (**Kultivar A**, **Kultivar B**, dan **Kultivar C**) berdasarkan 13 parameter analisis kimia menggunakan `scikit-learn` *pipeline*, artefak `joblib`, aplikasi interaktif `Streamlit`, dan notebook `Google Colab`.
 
 ## Penentuan Kasus & Dataset (NIM Modulo 10)
